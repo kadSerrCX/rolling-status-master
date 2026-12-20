@@ -1,16 +1,24 @@
 # Projecto de mecanica 
-Tengo ideas a florar en primavera 2025 madurando C/C++ cual árbol si acaso rudimenta siempre verde, SQLite brinda vstest en breakpoint remarcado. 
-` Codigo en linea 0x0`
-Exploración de ASP.NET desde la línea de comando en su versión v4.07 permite automatizar tareas, compilar proyectos, emprender marcos de flujos temporales,y analizar entornos con informacion `Devuelve error 1 o 0x0000` 
+ Sujeto asignado a correspondencia: JUAN IGNACIO @PC
+Expuesto abrev. tipo [C/AA2](.cert, .caacert, .txt):  
+> [!NOTE]
+> **Card #01 — `shared_ptr` (The Group Chat)**
+> * **Role:** Shares a control block (`use_count()`) and frees the resource when the last owner leaves.
+> * **Signature move:** `reset()` to step out, `owner_before()` to keep order.
+> * **Lore:** Even a null-initialized pointer can carry a control block—quietly holding space.
 
-| Código              |Lanzamiento|        
-| -------             |    ----   |
-| Acciones.Github     | v1.8.17   |
 
-Facilitando al marco un entorno florecido a flujos __build__.
-Esta metodología es útil sabiendo cada interfaz gráfica o desarrolladores UI de entornos atormentadores,tal UX/U es efervescente en sueldo AR/US y tokens id.
-Mi empresa enfrenta la escasez en torno, al entorno político y la democracia de los involucrados.  Somos un equipo sorprendente en la actualidad, entonces mi experiencia hace *4 años* aquí es util. Tenemos procesos contados desde API hasta WebHooks en plataforma IoT devices, y quizas en un futuro oGPT4.1-mini sea parte del equipo!
-| Arbol de procesos(AST, tree)    |Rama de cambio correspondiente  | Version del protocolo|        
-| --------------------            | ---------------------          |   -------------------|
-| SMS(Server Manage Sql)          |  webhook-push-release          |           1          |
-| Python Pypi                     |  concat-source-mapping         |           2.3        |
+La propuesta es el tipo conmutado hacia LDAP en WLan y HTTP\https. El servicio corresponde en (.doc,.xslx) y archivo(.tar,.gz,.gzip). Los tipos en solicitud 
+
+| Cadena de cuerdas formato xmlns      | Formato del codigo y asignacion | Modulo asignado y detalles|        
+| --------------------                 | ---------------------           |   -------------------|
+|xmlns:pkg=http://schemas.microsoft.com                                  |Proxy=”StackProxies” **IpAssign**| NULL
+|pkg:contentType=”application/vnd.openxmlformats-package.relationships+xml”|Target=”wwwroot”, **application+vnd.json**| NULL
+
+Otro ideal del lenguaje de marcado para anotar ‘ru/es.es’.
+
+ > [!WARNING]
+> **Card #02 — `weak_ptr` (The Lurker)**
+> * **Role:** Watches without owning; breaks reference cycles.
+> * **Catch:** Calling `shared_ptr(wp)` when expired throws [`bad_weak_ptr`](https://learn.microsoft.com/es-es/cpp/standard-library/bad-weak-ptr-class?view=msvc-180).
+
